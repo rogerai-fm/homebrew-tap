@@ -10,22 +10,22 @@ class Roger < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rogerai-fyi/roger/releases/download/v#{version}/roger-darwin-arm64"
+      url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-darwin-arm64"
       sha256 "bbaf86457dd705982fa629a713dccccd7ac7185ce1ba86027b058e422597ff66"
     end
     on_intel do
-      url "https://github.com/rogerai-fyi/roger/releases/download/v#{version}/roger-darwin-amd64"
+      url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-darwin-amd64"
       sha256 "a019547e453193b9bd13c00cbc3ae7ab839137ff63bb47cca5e7d25522a460cb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rogerai-fyi/roger/releases/download/v#{version}/roger-linux-arm64"
+      url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-linux-arm64"
       sha256 "5710fd239665298ca8fb7202ac7c2caea86ebe255af6dc052f11caeeea019988"
     end
     on_intel do
-      url "https://github.com/rogerai-fyi/roger/releases/download/v#{version}/roger-linux-amd64"
+      url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-linux-amd64"
       sha256 "a6640ed0d04fc4541347cafb1463f086347824eb25505845874ed5ec69cf5b36"
     end
   end
