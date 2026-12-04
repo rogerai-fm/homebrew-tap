@@ -3,7 +3,7 @@
 class Roger < Formula
   desc "Two-way radio for GPUs: consume and share LLM/voice models over the broker"
   homepage "https://rogerai.fm"
-  version "7.2.2"
+  version "7.3.0"
   # PolyForm Perimeter 1.0.0 — source-available, not an SPDX id, so `brew audit` can't
   # match it; :cannot_represent is Homebrew's blessed value for exactly this case.
   license :cannot_represent
@@ -11,22 +11,22 @@ class Roger < Formula
   on_macos do
     on_arm do
       url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-darwin-arm64"
-      sha256 "7cc67ab020feca9aadac40240e102602da0431ba34e6e7df3988ba663aa920f2"
+      sha256 "fb539995b473cd1ce055374c4448dcf7cde5d387be091e9a587d243ca14c7f47"
     end
     on_intel do
       url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-darwin-amd64"
-      sha256 "3a02d87143415f8d7f3e080911733a77f9c7cadcae02d6548e7b4d6bfb39eb6d"
+      sha256 "eb9a07d72d974f4354853f2f1a25b28d0d34f583042a963686c28c7a06023252"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-linux-arm64"
-      sha256 "c798af6f1789b05cb03e2ad3ed3fdc083bd97f87e61cb80190923977e633e27a"
+      sha256 "f5ccfb5f65da9613b7288138e82c85e0e13a3b8364e79de2cc80b6dda9c8cbd6"
     end
     on_intel do
       url "https://github.com/rogerai-fm/roger/releases/download/v#{version}/roger-linux-amd64"
-      sha256 "aa7964e1987f6ac87f5b95174301a544e90031670a3dac94804e16fb846cb7f7"
+      sha256 "4ccbf88c056125fe31bd30eedbc97e67196bbbbfbc00bf37d0f6a2e9eaffa1f4"
     end
   end
 
